@@ -31,5 +31,3 @@ O leitor aceita separador por vírgula (`,`), ponto e vírgula (`;`) ou tabulaç
 ## Licença
 
 © 2026 PixelDock. All rights reserved.
-
-yourbot-verify-8d66a74567a3a1d8
